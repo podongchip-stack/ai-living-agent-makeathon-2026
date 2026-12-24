@@ -1,8 +1,10 @@
 #develop
 
-## 커밋 규칙
+## 📝 커밋 규칙
 
-형식: `타입: 설명` (설명은 영어로 작성)
+**커밋 메시지는 영어로 작성한다.**
+
+형식: `타입: 설명`
 예: `feat: add voice input`
 
 | 타입 | 언제 쓰나 |
@@ -20,9 +22,26 @@
 | `chore` | 그 밖의 잡일 |
 | `revert` | 이전 커밋 되돌리기 |
 
-## Commit Convention
+## 🌿 브랜치 규칙
 
-Format: `type: description` (write the description in English)
+- `develop`에서 작업 브랜치를 만들어 개발한다. (예: `feature/voice-input`)
+- 작업이 끝나면 PR(Pull Request, 머지 요청)을 만들어 `develop`에 머지한다.
+- `main`과 `develop`에는 직접 푸시하지 않는다.
+- `main`에는 최종본만 마지막에 `develop`에서 PR로 머지한다.
+
+```bash
+git switch develop
+git pull
+git switch -c feature/voice-input
+# 작업 후 커밋
+git push -u origin feature/voice-input
+```
+
+## 📝 Commit Convention
+
+**Commit messages must be written in English.**
+
+Format: `type: description`
 Example: `feat: add voice input`
 
 | Type | When to use |
@@ -39,3 +58,18 @@ Example: `feat: add voice input`
 | `ci` | Automated checks and deployment settings |
 | `chore` | Other maintenance tasks |
 | `revert` | Reverting a previous commit |
+
+## 🌿 Branch Rules
+
+- Create a working branch from `develop` and build there. (e.g. `feature/voice-input`)
+- When the work is done, open a Pull Request and merge it into `develop`.
+- Do not push directly to `main` or `develop`.
+- Only the final version goes into `main`, at the end, through a Pull Request from `develop`.
+
+```bash
+git switch develop
+git pull
+git switch -c feature/voice-input
+# commit your work
+git push -u origin feature/voice-input
+```
