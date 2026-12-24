@@ -24,6 +24,7 @@
 
 ## 🌿 브랜치 규칙
 
+- 작업을 시작할 때 어떤 브랜치에서 작업할지 디스코드 서버에 메시지를 남기고 시작한다.
 - `develop`에서 작업 브랜치를 만들어 개발한다. (예: `feature/voice-input`)
 - 작업이 끝나면 PR(Pull Request, 머지 요청)을 만들어 `develop`에 머지한다.
 - `main`과 `develop`에는 직접 푸시하지 않는다.
@@ -36,6 +37,11 @@ git switch -c feature/voice-input
 # 작업 후 커밋
 git push -u origin feature/voice-input
 ```
+
+## 🔒 비밀 정보 규칙
+
+- API 키와 비밀번호는 `.env`에만 넣고 커밋하지 않는다.
+- 실수로 올렸다면 지우는 것으로 끝내지 말고 키를 바로 폐기하고 새로 발급한다.
 
 ## 📝 Commit Convention
 
@@ -61,6 +67,7 @@ Example: `feat: add voice input`
 
 ## 🌿 Branch Rules
 
+- Before you start working, post a message on the Discord server saying which branch you will work on.
 - Create a working branch from `develop` and build there. (e.g. `feature/voice-input`)
 - When the work is done, open a Pull Request and merge it into `develop`.
 - Do not push directly to `main` or `develop`.
@@ -73,3 +80,8 @@ git switch -c feature/voice-input
 # commit your work
 git push -u origin feature/voice-input
 ```
+
+## 🔒 Secrets
+
+- Put API keys and passwords only in `.env`, and never commit it.
+- If one gets pushed, deleting it is not enough: revoke the key right away and issue a new one.
